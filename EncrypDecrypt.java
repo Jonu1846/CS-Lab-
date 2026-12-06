@@ -28,7 +28,7 @@ public class EncrypDecrypt {
 
         System.out.print("Encrypted value = ");
         for (int i = 0; i < password.length; i++) {
-            System.out.printf("%04X ", (int)password[i]);
+            System.out.printf("%02X ", (int)password[i]);
         }
         System.out.println();
 
