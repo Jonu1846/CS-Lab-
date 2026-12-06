@@ -12,7 +12,6 @@ public class CaesarCipher {
         String txt = sc.nextLine();
         System.out.print("Enter Key Value: ");
         int key = sc.nextInt();
-
         for (int i = 0; i < txt.length(); i++) {
             char ch = txt.charAt(i);
             for (int j = 0; j < 26; j++) {
@@ -23,7 +22,6 @@ public class CaesarCipher {
             }
         }
         System.out.println("Encrypted text:" + cipher);
-
         for (int i = 0; i < cipher.length(); i++) {
             char ch = cipher.charAt(i);
             for (int j = 0; j < 26; j++) {
