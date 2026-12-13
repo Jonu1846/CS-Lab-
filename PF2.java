@@ -96,6 +96,13 @@ public class PF2 {
             else
                 decrypted += "" + matrix[r1][c2] + matrix[r2][c1];
         }
+        System.out.println("\nPlayfair Matrix:");
+             for (int r = 0; r < 5; r++) {
+              for (int c = 0; c < 5; c++) {
+                 System.out.print(matrix[r][c] + " ");
+                }
+                System.out.println();
+            }
 
         System.out.println("Prepared text: " + prepared);
         System.out.println("Encrypted text: " + encrypted);

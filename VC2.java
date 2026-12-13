@@ -4,7 +4,7 @@ import java.util.Scanner;
 public class VC2 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        String alpha = "ABCDEFGHIJKLMNOPQRSTUVWXYZ", cipher = "", detxt = "", newKey = "";
+        String alp = "ABCDEFGHIJKLMNOPQRSTUVWXYZ", citxt = "", d = "", newKey = "";
 
         System.out.print("\nEnter the Plaintext: ");
         String txt = sc.nextLine();
@@ -21,10 +21,10 @@ public class VC2 {
             char k = newKey.charAt(i);
 
             for (int j = 0; j < 26; j++) {
-                if (alpha.charAt(j) == ch) {
+                if (alp.charAt(j) == ch) {
                     for (int l = 0; l < 26; l++) {
-                        if (alpha.charAt(l) == k) {
-                            cipher += alpha.charAt((j + l) % 26);
+                        if (alp.charAt(l) == k) {
+                            citxt+= alp.charAt((j + l) % 26);
                             break;
                         }
                     }
@@ -33,17 +33,17 @@ public class VC2 {
             }
         }
 
-        System.out.println("Encrypted text: " + cipher);
+        System.out.println("Encrypted text: " + citxt);
 
-        for (int i = 0; i < cipher.length(); i++) {
-            char ch = cipher.charAt(i);
+        for (int i = 0; i < citxt.length(); i++) {
+            char ch = citxt.charAt(i);
             char k = newKey.charAt(i);
 
             for (int j = 0; j < 26; j++) {
-                if (alpha.charAt(j) == ch) {
+                if (alp.charAt(j) == ch) {
                     for (int l = 0; l < 26; l++) {
-                        if (alpha.charAt(l) == k) {
-                            detxt += alpha.charAt(((j - l) % 26 + 26) % 26);
+                        if (alp.charAt(l) == k) {
+                            d += alp.charAt(((j - l) % 26 + 26) % 26);
                             break;
                         }
                     }
@@ -52,7 +52,7 @@ public class VC2 {
             }
         }
 
-        System.out.println("Decrypted Text: " + detxt);
+        System.out.println("Decrypted Text: " + d);
         sc.close();
     }
 }
